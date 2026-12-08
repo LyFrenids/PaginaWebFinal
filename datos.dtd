@@ -1,0 +1,34 @@
+<!ELEMENT catalogo (metadatos, productos)>
+<!ATTLIST catalogo
+  xmlns:xsi CDATA #IMPLIED
+  xsi:noNamespaceSchemaLocation CDATA #IMPLIED
+>
+
+<!ELEMENT metadatos (titulo, moneda, actualizacion)>
+<!ELEMENT titulo (#PCDATA)>
+<!ELEMENT moneda (#PCDATA)>
+<!ELEMENT actualizacion (#PCDATA)>
+
+<!ELEMENT productos (producto+)>
+<!ELEMENT producto (nombre, sku, precio, stock, estado, imagen, descripcion, especificaciones, garantia)>
+<!ATTLIST producto
+  id ID #REQUIRED
+  categoria (Monitores|Auriculares|Interfaces|Microfonos) #REQUIRED
+  destacado (si|no) #REQUIRED
+>
+
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT sku (#PCDATA)>
+<!ELEMENT precio (#PCDATA)>
+<!ELEMENT stock (#PCDATA)>
+<!ELEMENT estado (#PCDATA)>
+<!ELEMENT imagen (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+
+<!ELEMENT especificaciones (potencia, respuesta, conectividad, peso)>
+<!ELEMENT potencia (#PCDATA)>
+<!ELEMENT respuesta (#PCDATA)>
+<!ELEMENT conectividad (#PCDATA)>
+<!ELEMENT peso (#PCDATA)>
+
+<!ELEMENT garantia (#PCDATA)>

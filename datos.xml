@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="catalogo.xsl"?>
+<catalogo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="datos.xsd">
+  <metadatos>
+    <titulo>Catálogo Oficial Lumen Audio 2026</titulo>
+    <moneda>USD</moneda>
+    <actualizacion>2026-12-01</actualizacion>
+  </metadatos>
+
+  <productos>
+    <producto id="LA-MON-01" categoria="Monitores" destacado="si">
+      <nombre>Lumen Studio Monitor S5</nombre>
+      <sku>LA-MON-01</sku>
+      <precio>349.00</precio>
+      <stock>14</stock>
+      <estado>Disponible</estado>
+      <imagen>assets/prod-monitor-s5.svg</imagen>
+      <descripcion>Monitor de campo cercano biamplificado de 5 pulgadas con guía de ondas acústica y respuesta plana para mezcla profesional.</descripcion>
+      <especificaciones>
+        <potencia>90 W RMS Clase D</potencia>
+        <respuesta>45 Hz - 24 kHz</respuesta>
+        <conectividad>XLR, TRS 1/4", RCA</conectividad>
+        <peso>5.8 kg</peso>
+      </especificaciones>
+      <garantia>3 años</garantia>
+    </producto>
+
+    <producto id="LA-MON-02" categoria="Monitores" destacado="no">
+      <nombre>Lumen Reference Monitor R8</nombre>
+      <sku>LA-MON-02</sku>
+      <precio>599.00</precio>
+      <stock>6</stock>
+      <estado>Pocas unidades</estado>
+      <imagen>assets/prod-monitor-r8.svg</imagen>
+      <descripcion>Monitor de referencia de 8 pulgadas con tweeter de cinta AMT, calibración DSP de sala y rango dinámico extendido.</descripcion>
+      <especificaciones>
+        <potencia>160 W RMS Clase AB/D</potencia>
+        <respuesta>34 Hz - 30 kHz</respuesta>
+        <conectividad>XLR balanceado, AES/EBU</conectividad>
+        <peso>10.4 kg</peso>
+      </especificaciones>
+      <garantia>3 años</garantia>
+    </producto>
+
+    <producto id="LA-AUR-01" categoria="Auriculares" destacado="si">
+      <nombre>Lumen Planar H1 Pro</nombre>
+      <sku>LA-AUR-01</sku>
+      <precio>429.00</precio>
+      <stock>19</stock>
+      <estado>Disponible</estado>
+      <imagen>assets/prod-auricular-h1.svg</imagen>
+      <descripcion>Auriculares abiertos magneto-planares con diafragma ultrafino, escena sonora tridimensional y almohadillas de terciopelo acústico.</descripcion>
+      <especificaciones>
+        <potencia>Transductor planar 98 mm</potencia>
+        <respuesta>10 Hz - 45 kHz</respuesta>
+        <conectividad>Mini XLR dual a 6.35 mm</conectividad>
+        <peso>0.38 kg</peso>
+      </especificaciones>
+      <garantia>2 años</garantia>
+    </producto>
+
+    <producto id="LA-AUR-02" categoria="Auriculares" destacado="no">
+      <nombre>Lumen Closed Track C4</nombre>
+      <sku>LA-AUR-02</sku>
+      <precio>189.00</precio>
+      <stock>27</stock>
+      <estado>Disponible</estado>
+      <imagen>assets/prod-auricular-c4.svg</imagen>
+      <descripcion>Auriculares cerrados de alto aislamiento pasivo ideales para grabación vocal, podcasting y monitoreo en cabina.</descripcion>
+      <especificaciones>
+        <potencia>Driver dinámico 45 mm</potencia>
+        <respuesta>15 Hz - 28 kHz</respuesta>
+        <conectividad>Cable desmontable 3.5 mm / 6.35 mm</conectividad>
+        <peso>0.29 kg</peso>
+      </especificaciones>
+      <garantia>2 años</garantia>
+    </producto>
+
+    <producto id="LA-INT-01" categoria="Interfaces" destacado="si">
+      <nombre>Lumen CoreInterface 4x4 USB-C</nombre>
+      <sku>LA-INT-01</sku>
+      <precio>299.00</precio>
+      <stock>11</stock>
+      <estado>Disponible</estado>
+      <imagen>assets/prod-interfaz-4x4.svg</imagen>
+      <descripcion>Interfaz de audio de 32 bits / 192 kHz con cuatro preamplificadores discretos de ultra bajo ruido y monitoreo directo sin latencia.</descripcion>
+      <especificaciones>
+        <potencia>Alimentación USB-C / 48V Phantom</potencia>
+        <respuesta>20 Hz - 20 kHz (+/-0.1 dB)</respuesta>
+        <conectividad>USB-C, 4 Combo XLR/TRS, MIDI</conectividad>
+        <peso>1.15 kg</peso>
+      </especificaciones>
+      <garantia>3 años</garantia>
+    </producto>
+
+    <producto id="LA-INT-02" categoria="Interfaces" destacado="no">
+      <nombre>Lumen RackPre 8i Thunderbolt</nombre>
+      <sku>LA-INT-02</sku>
+      <precio>749.00</precio>
+      <stock>4</stock>
+      <estado>Pocas unidades</estado>
+      <imagen>assets/prod-interfaz-8i.svg</imagen>
+      <descripcion>Sistema de conversión AD/DA en formato rack 1U con ocho canales clase A, reloj Word Clock y expansión óptica ADAT.</descripcion>
+      <especificaciones>
+        <potencia>Fuente interna 100-240V</potencia>
+        <respuesta>10 Hz - 40 kHz (+/-0.15 dB)</respuesta>
+        <conectividad>Thunderbolt 4, ADAT, S/PDIF</conectividad>
+        <peso>3.4 kg</peso>
+      </especificaciones>
+      <garantia>5 años</garantia>
+    </producto>
+
+    <producto id="LA-MIC-01" categoria="Microfonos" destacado="si">
+      <nombre>Lumen Condenser V7 FET</nombre>
+      <sku>LA-MIC-01</sku>
+      <precio>269.00</precio>
+      <stock>16</stock>
+      <estado>Disponible</estado>
+      <imagen>assets/prod-microfono-v7.svg</imagen>
+      <descripcion>Micrófono de condensador cardioide de gran diafragma pulverizado en oro, filtro paso alto integrado y suspensión antivibratoria.</descripcion>
+      <especificaciones>
+        <potencia>48V Phantom (3.2 mA)</potencia>
+        <respuesta>20 Hz - 20 kHz</respuesta>
+        <conectividad>XLR de 3 pines bañado en oro</conectividad>
+        <peso>0.52 kg</peso>
+      </especificaciones>
+      <garantia>3 años</garantia>
+    </producto>
+
+    <producto id="LA-MIC-02" categoria="Microfonos" destacado="no">
+      <nombre>Lumen Broadcast Dynamic D2</nombre>
+      <sku>LA-MIC-02</sku>
+      <precio>219.00</precio>
+      <stock>0</stock>
+      <estado>Bajo pedido</estado>
+      <imagen>assets/prod-microfono-d2.svg</imagen>
+      <descripcion>Micrófono dinámico supercardioide para locución, streaming y captura de amplificadores con rechazo superior de ruido ambiental.</descripcion>
+      <especificaciones>
+        <potencia>Pasivo / Preamplificador +25 dB recomendado</potencia>
+        <respuesta>50 Hz - 18 kHz</respuesta>
+        <conectividad>XLR balanceado</conectividad>
+        <peso>0.64 kg</peso>
+      </especificaciones>
+      <garantia>2 años</garantia>
+    </producto>
+  </productos>
+</catalogo>
