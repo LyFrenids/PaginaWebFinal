@@ -4,7 +4,7 @@
           xsi:noNamespaceSchemaLocation="datos.xsd">
   <metadatos>
     <titulo>Catálogo Oficial Lumen Audio 2026</titulo>
-    <moneda>USD</moneda>
+    <moneda>RD</moneda>
     <actualizacion>2026-12-01</actualizacion>
   </metadatos>
 
