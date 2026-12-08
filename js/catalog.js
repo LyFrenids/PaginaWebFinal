@@ -1,5 +1,5 @@
 /**
- * Lumen Audio — Carga dinámica del catálogo desde datos.xml
+ * FrandyAudios — Carga dinámica del catálogo desde datos.xml
  * Usa XSLTProcessor cuando el navegador lo soporta y un renderizador DOM
  * equivalente en navegadores modernos que han retirado XSLTProcessor.
  */

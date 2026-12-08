@@ -3,15 +3,15 @@
 <catalogo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
           xsi:noNamespaceSchemaLocation="datos.xsd">
   <metadatos>
-    <titulo>Catálogo Oficial Lumen Audio 2026</titulo>
+    <titulo>Catálogo Oficial FrandyAudios 2026</titulo>
     <moneda>RD</moneda>
     <actualizacion>2026-12-01</actualizacion>
   </metadatos>
 
   <productos>
-    <producto id="LA-MON-01" categoria="Monitores" destacado="si">
-      <nombre>Lumen Studio Monitor S5</nombre>
-      <sku>LA-MON-01</sku>
+    <producto id="FA-MON-01" categoria="Monitores" destacado="si">
+      <nombre>FrandyAudios Studio Monitor S5</nombre>
+      <sku>FA-MON-01</sku>
       <precio>349.00</precio>
       <stock>14</stock>
       <estado>Disponible</estado>
@@ -26,9 +26,9 @@
       <garantia>3 años</garantia>
     </producto>
 
-    <producto id="LA-MON-02" categoria="Monitores" destacado="no">
-      <nombre>Lumen Reference Monitor R8</nombre>
-      <sku>LA-MON-02</sku>
+    <producto id="FA-MON-02" categoria="Monitores" destacado="no">
+      <nombre>FrandyAudios Reference Monitor R8</nombre>
+      <sku>FA-MON-02</sku>
       <precio>599.00</precio>
       <stock>6</stock>
       <estado>Pocas unidades</estado>
@@ -43,9 +43,9 @@
       <garantia>3 años</garantia>
     </producto>
 
-    <producto id="LA-AUR-01" categoria="Auriculares" destacado="si">
-      <nombre>Lumen Planar H1 Pro</nombre>
-      <sku>LA-AUR-01</sku>
+    <producto id="FA-AUR-01" categoria="Auriculares" destacado="si">
+      <nombre>FrandyAudios Planar H1 Pro</nombre>
+      <sku>FA-AUR-01</sku>
       <precio>429.00</precio>
       <stock>19</stock>
       <estado>Disponible</estado>
@@ -60,9 +60,9 @@
       <garantia>2 años</garantia>
     </producto>
 
-    <producto id="LA-AUR-02" categoria="Auriculares" destacado="no">
-      <nombre>Lumen Closed Track C4</nombre>
-      <sku>LA-AUR-02</sku>
+    <producto id="FA-AUR-02" categoria="Auriculares" destacado="no">
+      <nombre>FrandyAudios Closed Track C4</nombre>
+      <sku>FA-AUR-02</sku>
       <precio>189.00</precio>
       <stock>27</stock>
       <estado>Disponible</estado>
@@ -77,9 +77,9 @@
       <garantia>2 años</garantia>
     </producto>
 
-    <producto id="LA-INT-01" categoria="Interfaces" destacado="si">
-      <nombre>Lumen CoreInterface 4x4 USB-C</nombre>
-      <sku>LA-INT-01</sku>
+    <producto id="FA-INT-01" categoria="Interfaces" destacado="si">
+      <nombre>FrandyAudios CoreInterface 4x4 USB-C</nombre>
+      <sku>FA-INT-01</sku>
       <precio>299.00</precio>
       <stock>11</stock>
       <estado>Disponible</estado>
@@ -94,9 +94,9 @@
       <garantia>3 años</garantia>
     </producto>
 
-    <producto id="LA-INT-02" categoria="Interfaces" destacado="no">
-      <nombre>Lumen RackPre 8i Thunderbolt</nombre>
-      <sku>LA-INT-02</sku>
+    <producto id="FA-INT-02" categoria="Interfaces" destacado="no">
+      <nombre>FrandyAudios RackPre 8i Thunderbolt</nombre>
+      <sku>FA-INT-02</sku>
       <precio>749.00</precio>
       <stock>4</stock>
       <estado>Pocas unidades</estado>
@@ -111,9 +111,9 @@
       <garantia>5 años</garantia>
     </producto>
 
-    <producto id="LA-MIC-01" categoria="Microfonos" destacado="si">
-      <nombre>Lumen Condenser V7 FET</nombre>
-      <sku>LA-MIC-01</sku>
+    <producto id="FA-MIC-01" categoria="Microfonos" destacado="si">
+      <nombre>FrandyAudios Condenser V7 FET</nombre>
+      <sku>FA-MIC-01</sku>
       <precio>269.00</precio>
       <stock>16</stock>
       <estado>Disponible</estado>
@@ -128,9 +128,9 @@
       <garantia>3 años</garantia>
     </producto>
 
-    <producto id="LA-MIC-02" categoria="Microfonos" destacado="no">
-      <nombre>Lumen Broadcast Dynamic D2</nombre>
-      <sku>LA-MIC-02</sku>
+    <producto id="FA-MIC-02" categoria="Microfonos" destacado="no">
+      <nombre>FrandyAudios Broadcast Dynamic D2</nombre>
+      <sku>FA-MIC-02</sku>
       <precio>219.00</precio>
       <stock>0</stock>
       <estado>Bajo pedido</estado>

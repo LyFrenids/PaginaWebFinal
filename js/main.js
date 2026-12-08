@@ -1,5 +1,5 @@
 /**
- * Lumen Audio — Navegación móvil accesible y utilidades compartidas
+ * FrandyAudios — Navegación móvil accesible y utilidades compartidas
  */
 document.addEventListener("DOMContentLoaded", () => {
   const navToggle = document.querySelector(".nav-toggle");

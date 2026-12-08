@@ -1,5 +1,5 @@
 /**
- * Lumen Audio — Validación accesible del formulario de contacto
+ * FrandyAudios — Validación accesible del formulario de contacto
  */
 document.addEventListener("DOMContentLoaded", () => {
   const form = document.getElementById("contact-form");
