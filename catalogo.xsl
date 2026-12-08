@@ -35,7 +35,7 @@
           <xsl:text> equipos del catálogo</xsl:text>
         </p>
         <p class="catalog-source-tag">
-          Fuente XML actualizada: <time datetime="{metadatos/actualizacion}"><xsl:value-of select="metadatos/actualizacion"/></time>
+          Lista actualizada: <time datetime="{metadatos/actualizacion}"><xsl:value-of select="metadatos/actualizacion"/></time>
         </p>
       </div>
 
@@ -88,8 +88,8 @@
           <!-- Tabla resumen accesible generada dinámicamente desde el mismo XML -->
           <section class="catalog-table-section" aria-labelledby="xslt-table-heading">
             <div class="section-heading-inline">
-              <h3 id="xslt-table-heading">Matriz comparativa generada desde XML</h3>
-              <p>Resumen técnico de los <xsl:value-of select="count($productosFiltrados)"/> equipos seleccionados.</p>
+              <h3 id="xslt-table-heading">Comparativa rápida de especificaciones</h3>
+              <p>Resumen técnico de los <xsl:value-of select="count($productosFiltrados)"/> equipos mostrados arriba.</p>
             </div>
             <div class="table-responsive">
               <table class="data-table" aria-describedby="xslt-table-caption">
@@ -205,7 +205,7 @@
             <span class="price-currency"><xsl:value-of select="$moneda"/></span>
           </div>
           <a class="btn btn-outline btn-sm" href="contact.html?producto={sku}">
-            Cotizar equipo
+            Consultar equipo
           </a>
         </div>
       </div>

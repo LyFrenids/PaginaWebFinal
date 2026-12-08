@@ -15,8 +15,8 @@
       <precio>349.00</precio>
       <stock>14</stock>
       <estado>Disponible</estado>
-      <imagen>assets/prod-monitor-s5.svg</imagen>
-      <descripcion>Monitor de campo cercano biamplificado de 5 pulgadas con guía de ondas acústica y respuesta plana para mezcla profesional.</descripcion>
+      <imagen>assets/prod-monitor-s5.jpg</imagen>
+      <descripcion>Monitor compacto de 5 pulgadas ideal para habitaciones pequeñas y home studios; agudos suaves que no fatigan tras horas de mezcla.</descripcion>
       <especificaciones>
         <potencia>90 W RMS Clase D</potencia>
         <respuesta>45 Hz - 24 kHz</respuesta>
@@ -32,8 +32,8 @@
       <precio>599.00</precio>
       <stock>6</stock>
       <estado>Pocas unidades</estado>
-      <imagen>assets/prod-monitor-r8.svg</imagen>
-      <descripcion>Monitor de referencia de 8 pulgadas con tweeter de cinta AMT, calibración DSP de sala y rango dinámico extendido.</descripcion>
+      <imagen>assets/prod-monitor-r8.jpg</imagen>
+      <descripcion>Monitor de 8 pulgadas con tweeter de cinta AMT y ajuste de sala para escuchar el subgrave real sin necesidad de subwoofer aparte.</descripcion>
       <especificaciones>
         <potencia>160 W RMS Clase AB/D</potencia>
         <respuesta>34 Hz - 30 kHz</respuesta>
@@ -49,8 +49,8 @@
       <precio>429.00</precio>
       <stock>19</stock>
       <estado>Disponible</estado>
-      <imagen>assets/prod-auricular-h1.svg</imagen>
-      <descripcion>Auriculares abiertos magneto-planares con diafragma ultrafino, escena sonora tridimensional y almohadillas de terciopelo acústico.</descripcion>
+      <imagen>assets/prod-auricular-h1.jpg</imagen>
+      <descripcion>Auriculares abiertos planares con almohadillas de terciopelo respirable; pensados para tomar decisiones de mezcla y máster de noche.</descripcion>
       <especificaciones>
         <potencia>Transductor planar 98 mm</potencia>
         <respuesta>10 Hz - 45 kHz</respuesta>
@@ -66,8 +66,8 @@
       <precio>189.00</precio>
       <stock>27</stock>
       <estado>Disponible</estado>
-      <imagen>assets/prod-auricular-c4.svg</imagen>
-      <descripcion>Auriculares cerrados de alto aislamiento pasivo ideales para grabación vocal, podcasting y monitoreo en cabina.</descripcion>
+      <imagen>assets/prod-auricular-c4.jpg</imagen>
+      <descripcion>Auriculares cerrados cómodos y resistentes que aíslan bien la pista de acompañamiento para que no se cuele por el micrófono al grabar voces.</descripcion>
       <especificaciones>
         <potencia>Driver dinámico 45 mm</potencia>
         <respuesta>15 Hz - 28 kHz</respuesta>
@@ -83,8 +83,8 @@
       <precio>299.00</precio>
       <stock>11</stock>
       <estado>Disponible</estado>
-      <imagen>assets/prod-interfaz-4x4.svg</imagen>
-      <descripcion>Interfaz de audio de 32 bits / 192 kHz con cuatro preamplificadores discretos de ultra bajo ruido y monitoreo directo sin latencia.</descripcion>
+      <imagen>assets/prod-interfaz-4x4.jpg</imagen>
+      <descripcion>Interfaz de escritorio de aluminio con cuatro previos limpios, medidores claros y mezcla directa sin latencia para grabar voces e instrumentos.</descripcion>
       <especificaciones>
         <potencia>Alimentación USB-C / 48V Phantom</potencia>
         <respuesta>20 Hz - 20 kHz (+/-0.1 dB)</respuesta>
@@ -100,8 +100,8 @@
       <precio>749.00</precio>
       <stock>4</stock>
       <estado>Pocas unidades</estado>
-      <imagen>assets/prod-interfaz-8i.svg</imagen>
-      <descripcion>Sistema de conversión AD/DA en formato rack 1U con ocho canales clase A, reloj Word Clock y expansión óptica ADAT.</descripcion>
+      <imagen>assets/prod-interfaz-8i.jpg</imagen>
+      <descripcion>Ocho canales clase A en formato rack 1U para capturar baterías o bandas en vivo, con expansión ADAT cuando tu estudio crezca.</descripcion>
       <especificaciones>
         <potencia>Fuente interna 100-240V</potencia>
         <respuesta>10 Hz - 40 kHz (+/-0.15 dB)</respuesta>
@@ -117,8 +117,8 @@
       <precio>269.00</precio>
       <stock>16</stock>
       <estado>Disponible</estado>
-      <imagen>assets/prod-microfono-v7.svg</imagen>
-      <descripcion>Micrófono de condensador cardioide de gran diafragma pulverizado en oro, filtro paso alto integrado y suspensión antivibratoria.</descripcion>
+      <imagen>assets/prod-microfono-v7.jpg</imagen>
+      <descripcion>Condensador cardioide de gran diafragma con medios presentes y agudos sedosos para voz principal y guitarra acústica; incluye araña.</descripcion>
       <especificaciones>
         <potencia>48V Phantom (3.2 mA)</potencia>
         <respuesta>20 Hz - 20 kHz</respuesta>
@@ -134,8 +134,8 @@
       <precio>219.00</precio>
       <stock>0</stock>
       <estado>Bajo pedido</estado>
-      <imagen>assets/prod-microfono-d2.svg</imagen>
-      <descripcion>Micrófono dinámico supercardioide para locución, streaming y captura de amplificadores con rechazo superior de ruido ambiental.</descripcion>
+      <imagen>assets/prod-microfono-d2.jpg</imagen>
+      <descripcion>Micrófono dinámico de locución y voz cercana pensado para habitaciones sin tratar; rechaza eco, teclado y ruido de ambiente.</descripcion>
       <especificaciones>
         <potencia>Pasivo / Preamplificador +25 dB recomendado</potencia>
         <respuesta>50 Hz - 18 kHz</respuesta>

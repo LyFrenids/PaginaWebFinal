@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Contacta con Lumen Audio para cotizaciones, asesoría acústica y soporte técnico mediante nuestro formulario validado.">
-  <title>Contacto y Cotizaciones | Lumen Audio</title>
+  <meta name="description" content="Escribe al equipo de Lumen Audio para cotizaciones, pruebas en sala, asesoría acústica o soporte técnico.">
+  <title>Contacto | Lumen Audio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -17,7 +20,7 @@
         <img class="brand-logo" src="assets/logo.svg" alt="Logotipo de Lumen Audio" width="38" height="38">
         <span>
           Lumen Audio
-          <span class="brand-subtitle">Ingeniería de Estudio</span>
+          <span class="brand-subtitle">Taller Acústico</span>
         </span>
       </a>
 
@@ -48,9 +51,9 @@
           <span aria-hidden="true">/</span>
           <span>Contacto</span>
         </nav>
-        <h1>Asesoría técnica y cotizaciones</h1>
+        <h1>Hablemos de tu estudio</h1>
         <p>
-          Envíanos los requerimientos de tu sala o solicita disponibilidad de cualquier equipo del catálogo XML.
+          Cuéntanos qué estás armando, qué equipo te interesa probar o qué problema acústico quieres resolver. Te responde alguien del taller, el mismo día.
         </p>
       </div>
     </section>
@@ -58,9 +61,9 @@
     <section class="section" aria-labelledby="contact-form-heading">
       <div class="container split-grid">
         <div>
-          <h2 id="contact-form-heading">Formulario de solicitud</h2>
+          <h2 id="contact-form-heading">Escríbenos directamente</h2>
           <p class="lead">
-            Todos los campos marcados con <span class="required-mark">*</span> son obligatorios y cuentan con validación HTML5 y JavaScript accesible.
+            Los campos con <span class="required-mark">*</span> nos ayudan a darte una respuesta concreta desde el primer correo.
           </p>
 
           <div id="form-feedback" aria-live="assertive" style="margin-bottom: 1rem;"></div>
@@ -68,7 +71,7 @@
           <form id="contact-form" class="contact-form" novalidate>
             <div class="form-row">
               <div class="field-group">
-                <label for="full-name">Nombre completo <span class="required-mark" aria-hidden="true">*</span></label>
+                <label for="full-name">Tu nombre <span class="required-mark" aria-hidden="true">*</span></label>
                 <input id="full-name" name="fullName" class="form-control" type="text" required minlength="3" maxlength="80" autocomplete="name" placeholder="Ej. Camila Mendoza" aria-describedby="full-name-error">
                 <span id="full-name-error" class="field-error" role="alert"></span>
               </div>
@@ -82,34 +85,34 @@
 
             <div class="form-row">
               <div class="field-group">
-                <label for="phone">Teléfono de contacto <span class="required-mark" aria-hidden="true">*</span></label>
+                <label for="phone">Teléfono o WhatsApp <span class="required-mark" aria-hidden="true">*</span></label>
                 <input id="phone" name="phone" class="form-control" type="tel" required pattern="^[+]?[0-9\s\-]{8,18}$" autocomplete="tel" placeholder="+1 809 555 0148" aria-describedby="phone-hint phone-error">
-                <span id="phone-hint" class="field-hint">Entre 8 y 18 caracteres numéricos (opcional + y guiones).</span>
+                <span id="phone-hint" class="field-hint">Entre 8 y 18 dígitos (puedes incluir + y guiones).</span>
                 <span id="phone-error" class="field-error" role="alert"></span>
               </div>
 
               <div class="field-group">
-                <label for="topic">Tipo de consulta <span class="required-mark" aria-hidden="true">*</span></label>
+                <label for="topic">¿En qué te ayudamos? <span class="required-mark" aria-hidden="true">*</span></label>
                 <select id="topic" name="topic" class="form-control" required aria-describedby="topic-error">
-                  <option value="">Selecciona una opción</option>
-                  <option value="Cotización de equipo">Cotización de equipo</option>
-                  <option value="Asesoría acústica">Asesoría acústica</option>
-                  <option value="Soporte y garantía">Soporte y garantía</option>
-                  <option value="Alianza institucional">Alianza institucional</option>
+                  <option value="">Elige un motivo</option>
+                  <option value="Cotización de equipo">Cotización o disponibilidad</option>
+                  <option value="Asesoría acústica">Recomendación para mi sala</option>
+                  <option value="Soporte y garantía">Soporte técnico o garantía</option>
+                  <option value="Alianza institucional">Estudios, emisoras o escuelas</option>
                 </select>
                 <span id="topic-error" class="field-error" role="alert"></span>
               </div>
             </div>
 
             <div class="field-group">
-              <label for="product-ref">Equipo o SKU de interés (opcional)</label>
+              <label for="product-ref">Equipo o referencia de interés (opcional)</label>
               <input id="product-ref" name="productRef" class="form-control" type="text" maxlength="40" placeholder="Ej. LA-MON-01" aria-describedby="product-ref-hint">
-              <span id="product-ref-hint" class="field-hint">Si llegaste desde el catálogo, este campo se completa automáticamente.</span>
+              <span id="product-ref-hint" class="field-hint">Si vienes desde una ficha del catálogo, lo llenamos por ti.</span>
             </div>
 
             <div class="field-group">
-              <label for="message">Detalles del proyecto o consulta <span class="required-mark" aria-hidden="true">*</span></label>
-              <textarea id="message" name="message" class="form-control" rows="5" required minlength="15" maxlength="800" placeholder="Cuéntanos sobre tu sala, cantidad de equipos o requerimientos técnicos..." aria-describedby="message-hint message-error"></textarea>
+              <label for="message">Cuéntanos sobre tu sala o proyecto <span class="required-mark" aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" class="form-control" rows="5" required minlength="15" maxlength="800" placeholder="¿Qué espacio tienes, qué grabas principalmente o qué equipo quieres comparar en sala?" aria-describedby="message-hint message-error"></textarea>
               <span id="message-hint" class="field-hint">Mínimo 15 caracteres (<span id="char-count">0</span>/800).</span>
               <span id="message-error" class="field-error" role="alert"></span>
             </div>
@@ -117,32 +120,32 @@
             <div class="field-group">
               <label class="checkbox-row" for="terms">
                 <input id="terms" name="terms" type="checkbox" required aria-describedby="terms-error">
-                <span>Confirmo que los datos ingresados son verídicos y autorizo el contacto para responder esta solicitud. <span class="required-mark" aria-hidden="true">*</span></span>
+                <span>Acepto que me contacten por correo o teléfono para responder esta consulta. <span class="required-mark" aria-hidden="true">*</span></span>
               </label>
               <span id="terms-error" class="field-error" role="alert"></span>
             </div>
 
             <div class="hero-actions">
-              <button class="btn btn-primary" type="submit">Enviar solicitud</button>
-              <button class="btn btn-secondary" type="reset">Limpiar formulario</button>
+              <button class="btn btn-primary" type="submit">Enviar mensaje</button>
+              <button class="btn btn-secondary" type="reset">Borrar campos</button>
             </div>
           </form>
         </div>
 
         <aside class="contact-sidebar" aria-label="Canales y horarios de atención">
           <div class="info-card">
-            <h3>Canales directos</h3>
+            <h3>Dónde encontrarnos</h3>
             <ul class="contact-detail-list">
               <li>
-                <strong>Laboratorio y Showroom</strong>
-                <span>Av. Acústica 420, Módulo B, Estudio Central</span>
+                <strong>Taller y Sala de Escucha</strong>
+                <span>Calle Independencia, Módulo B</span>
               </li>
               <li>
-                <strong>Correo comercial</strong>
+                <strong>Ventas y cotizaciones</strong>
                 <a href="mailto:ventas@lumenaudio.example">ventas@lumenaudio.example</a>
               </li>
               <li>
-                <strong>Soporte técnico</strong>
+                <strong>Soporte de taller</strong>
                 <a href="mailto:soporte@lumenaudio.example">soporte@lumenaudio.example</a>
               </li>
               <li>
@@ -154,7 +157,7 @@
 
           <div class="table-responsive">
             <table class="data-table" aria-describedby="schedule-caption">
-              <caption id="schedule-caption">Horarios de atención y tiempos estimados de respuesta</caption>
+              <caption id="schedule-caption">Horarios de atención y tiempos habituales de respuesta</caption>
               <thead>
                 <tr>
                   <th scope="col">Canal</th>
@@ -174,8 +177,8 @@
                   <td>&lt; 24 horas</td>
                 </tr>
                 <tr>
-                  <th scope="row">Showroom</th>
-                  <td>Cita previa</td>
+                  <th scope="row">Pruebas en sala</th>
+                  <td>Con cita previa</td>
                   <td>Mismo día</td>
                 </tr>
               </tbody>
@@ -191,30 +194,30 @@
       <div class="footer-grid">
         <div>
           <h2>Lumen Audio</h2>
-          <p>Ingeniería acústica y soluciones profesionales de grabación, mezcla y monitoreo.</p>
+          <p>Taller de acústica y equipamiento de estudio. Diseñamos monitores, auriculares, interfaces y micrófonos pensados para trabajar a gusto todos los días.</p>
         </div>
         <div>
           <h3>Navegación</h3>
           <ul class="footer-links">
             <li><a href="index.html">Inicio</a></li>
             <li><a href="about.html">Nosotros</a></li>
-            <li><a href="catalog.html">Catálogo XML</a></li>
+            <li><a href="catalog.html">Catálogo</a></li>
             <li><a href="contact.html">Contacto</a></li>
           </ul>
         </div>
         <div>
-          <h3>Recursos XML</h3>
+          <h3>Ficha técnica abierta</h3>
           <ul class="footer-links">
-            <li><a href="datos.xml">Fuente datos.xml</a></li>
+            <li><a href="datos.xml">Catálogo datos.xml</a></li>
             <li><a href="datos.xsd">Esquema datos.xsd</a></li>
             <li><a href="datos.dtd">Definición datos.dtd</a></li>
-            <li><a href="catalogo.xsl">Hoja catalogo.xsl</a></li>
+            <li><a href="catalogo.xsl">Plantilla catalogo.xsl</a></li>
           </ul>
         </div>
         <div>
-          <h3>Atención</h3>
+          <h3>Visítanos</h3>
           <ul class="footer-links">
-            <li>Calle independencia</li>
+            <li>Calle Independencia</li>
             <li>Lun - Vie: 09:00 a 18:00</li>
             <li><a href="mailto:soporte@lumenaudio.example">soporte@lumenaudio.example</a></li>
           </ul>
@@ -222,7 +225,7 @@
       </div>
       <div class="footer-bottom">
         <span>&copy; 2026 Frandy Brito. Todos los derechos reservados.</span>
-        <span>Publicado para navegación estática en GitHub Pages.</span>
+        <span>Lumen Audio — Taller y sala de referencia</span>
       </div>
     </div>
   </footer>

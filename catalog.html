@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Catálogo dinámico de Lumen Audio generado en tiempo real a partir de datos.xml mediante transformación XSLT (catalogo.xsl).">
-  <title>Catálogo Dinámico XML + XSLT | Lumen Audio</title>
+  <meta name="description" content="Explora los monitores, auriculares, interfaces y micrófonos disponibles en Lumen Audio con filtros por categoría y comparación directa.">
+  <title>Catálogo de Equipos | Lumen Audio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -17,7 +20,7 @@
         <img class="brand-logo" src="assets/logo.svg" alt="Logotipo de Lumen Audio" width="38" height="38">
         <span>
           Lumen Audio
-          <span class="brand-subtitle">Ingeniería de Estudio</span>
+          <span class="brand-subtitle">Taller Acústico</span>
         </span>
       </a>
 
@@ -46,23 +49,23 @@
         <nav class="breadcrumb" aria-label="Ruta de navegación">
           <a href="index.html">Inicio</a>
           <span aria-hidden="true">/</span>
-          <span>Catálogo XML + XSLT</span>
+          <span>Catálogo</span>
         </nav>
-        <h1>Catálogo de equipamiento profesional</h1>
+        <h1>Equipos disponibles</h1>
         <p>
-          Vista generada dinámicamente al transformar <code>datos.xml</code> (validado con <code>datos.xsd</code>) mediante la hoja de estilos <code>catalogo.xsl</code>.
+          Filtra por línea de producto, compara especificaciones técnicas lado a lado y solicita cotización o prueba en sala del equipo que necesites.
         </p>
       </div>
     </section>
 
     <section class="section" aria-labelledby="catalog-controls-heading">
       <div class="container">
-        <h2 id="catalog-controls-heading" class="sr-only">Filtros del catálogo XSLT</h2>
+        <h2 id="catalog-controls-heading" class="sr-only">Filtros del catálogo</h2>
 
         <form class="catalog-toolbar" id="catalog-controls" role="search" aria-label="Filtrar y ordenar catálogo">
           <div class="filter-group">
-            <label for="catalog-search">Buscar por nombre, SKU o descripción</label>
-            <input id="catalog-search" class="form-control" type="search" placeholder="Ej. Monitor, USB-C, LA-AUR-01..." autocomplete="off">
+            <label for="catalog-search">Buscar equipo, función o referencia</label>
+            <input id="catalog-search" class="form-control" type="search" placeholder="Ej. Monitor, planar, USB-C, vocal..." autocomplete="off">
           </div>
 
           <div class="filter-group">
@@ -79,21 +82,21 @@
           <div class="filter-group">
             <label for="catalog-sort">Ordenar por</label>
             <select id="catalog-sort" class="form-control">
-              <option value="defecto">Orden del XML</option>
+              <option value="defecto">Selección recomendada</option>
               <option value="precio-asc">Precio: menor a mayor</option>
               <option value="precio-desc">Precio: mayor a menor</option>
               <option value="nombre-asc">Nombre: A - Z</option>
             </select>
           </div>
 
-          <button id="catalog-reset" class="btn btn-secondary" type="button">Restablecer</button>
+          <button id="catalog-reset" class="btn btn-secondary" type="button">Limpiar filtros</button>
         </form>
 
         <div id="catalog-status" aria-live="polite"></div>
 
-        <!-- Contenedor donde XSLTProcessor inyecta el HTML transformado -->
+        <!-- Contenedor donde XSLTProcessor inyecta el HTML transformado desde datos.xml + catalogo.xsl -->
         <div id="catalog-container">
-          <p class="lead">Cargando catálogo desde XML y aplicando transformación XSLT...</p>
+          <p class="lead">Cargando equipos disponibles...</p>
         </div>
       </div>
     </section>
@@ -104,30 +107,30 @@
       <div class="footer-grid">
         <div>
           <h2>Lumen Audio</h2>
-          <p>Ingeniería acústica y soluciones profesionales de grabación, mezcla y monitoreo.</p>
+          <p>Taller de acústica y equipamiento de estudio. Diseñamos monitores, auriculares, interfaces y micrófonos pensados para trabajar a gusto todos los días.</p>
         </div>
         <div>
           <h3>Navegación</h3>
           <ul class="footer-links">
             <li><a href="index.html">Inicio</a></li>
             <li><a href="about.html">Nosotros</a></li>
-            <li><a href="catalog.html">Catálogo XML</a></li>
+            <li><a href="catalog.html">Catálogo</a></li>
             <li><a href="contact.html">Contacto</a></li>
           </ul>
         </div>
         <div>
-          <h3>Recursos XML</h3>
+          <h3>Ficha técnica abierta</h3>
           <ul class="footer-links">
-            <li><a href="datos.xml">Fuente datos.xml</a></li>
+            <li><a href="datos.xml">Catálogo datos.xml</a></li>
             <li><a href="datos.xsd">Esquema datos.xsd</a></li>
             <li><a href="datos.dtd">Definición datos.dtd</a></li>
-            <li><a href="catalogo.xsl">Hoja catalogo.xsl</a></li>
+            <li><a href="catalogo.xsl">Plantilla catalogo.xsl</a></li>
           </ul>
         </div>
         <div>
-          <h3>Atención</h3>
+          <h3>Visítanos</h3>
           <ul class="footer-links">
-            <li>Calle independencia</li>
+            <li>Calle Independencia</li>
             <li>Lun - Vie: 09:00 a 18:00</li>
             <li><a href="mailto:soporte@lumenaudio.example">soporte@lumenaudio.example</a></li>
           </ul>
@@ -135,7 +138,7 @@
       </div>
       <div class="footer-bottom">
         <span>&copy; 2026 Frandy Brito. Todos los derechos reservados.</span>
-        <span>Publicado para navegación estática en GitHub Pages.</span>
+        <span>Lumen Audio — Taller y sala de referencia</span>
       </div>
     </div>
   </footer>

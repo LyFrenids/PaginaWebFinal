@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Conoce la historia, estándares acústicos, arquitectura XML/XSD/XSLT y tabla comparativa de ingeniería de Lumen Audio.">
+  <meta name="description" content="La historia detrás de Lumen Audio, cómo probamos cada equipo antes de entregarlo y nuestra tabla de garantías y soporte.">
   <title>Nosotros | Lumen Audio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -17,7 +20,7 @@
         <img class="brand-logo" src="assets/logo.svg" alt="Logotipo de Lumen Audio" width="38" height="38">
         <span>
           Lumen Audio
-          <span class="brand-subtitle">Ingeniería de Estudio</span>
+          <span class="brand-subtitle">Taller Acústico</span>
         </span>
       </a>
 
@@ -48,63 +51,72 @@
           <span aria-hidden="true">/</span>
           <span>Nosotros</span>
         </nav>
-        <h1>Ingeniería acústica y datos abiertos</h1>
+        <h1>Nacimos entre cables, soldadura y mezclas interminables</h1>
         <p>
-          Combinamos diseño electroacústico de precisión con estándares web abiertos para ofrecer documentación técnica transparente, accesible y verificable.
+          Lumen Audio empezó en un pequeño cuarto de pruebas buscando una cosa muy simple: escuchar una mezcla sin tener que adivinar cómo sonaría al día siguiente en el carro.
         </p>
       </div>
     </section>
 
     <section class="section" aria-labelledby="story-heading">
       <div class="container split-grid">
-        <article class="info-card">
-          <span class="eyebrow">Nuestra trayectoria</span>
-          <h2 id="story-heading">Del laboratorio de calibración al estudio moderno</h2>
-          <p>
-            Fundada por ingenieros de sonido y desarrolladores de sistemas embebidos, Lumen Audio nació con el objetivo de acercar herramientas de referencia calibradas a productores independientes, estudios de posproducción y centros educativos.
+        <div>
+          <span class="eyebrow">Nuestra historia</span>
+          <h2 id="story-heading">De calibrar equipos prestados a construir los nuestros</h2>
+          <p class="lead">
+            Detrás de cada caja hay horas reales de escucha con productores locales, locutores y músicos independientes que necesitaban herramientas confiables sin pagar precios inflados.
           </p>
           <p>
-            Cada línea de producto —desde nuestros monitores biamplificados hasta las interfaces Thunderbolt— se somete a pruebas de distorsión armónica total, respuesta en fase y estabilidad térmica antes de integrarse a nuestro inventario maestro.
+            Empezamos ajustando monitores usados y armando previos discretos para amigos del gremio. Con el tiempo entendimos que la mayoría de los problemas en un estudio casero no vienen de falta de talento, sino de equipos que colorean demasiado o interfaces que meten ruido cuando subes la ganancia.
           </p>
-        </article>
+          <p>
+            Hoy fabricamos ocho referencias esenciales. Cada una pasa por pruebas de ruido propio, estabilidad térmica y emparejamiento manual antes de llegar a nuestra sala en Calle Independencia.
+          </p>
 
-        <aside class="info-card" aria-labelledby="xml-arch-heading">
-          <span class="eyebrow">Arquitectura técnica</span>
-          <h2 id="xml-arch-heading">Integración XML, XSD y XSLT</h2>
-          <p>
-            El catálogo publicado en este sitio no utiliza datos rígidos en HTML; se genera dinámicamente en el navegador:
-          </p>
-          <ul class="footer-links" style="color: var(--color-ink-muted);">
-            <li><strong>1. Fuente:</strong> <code>datos.xml</code> almacena 8 registros con metadatos y especificaciones.</li>
-            <li><strong>2. Validación:</strong> <code>datos.xsd</code> (y <code>datos.dtd</code>) garantizan tipos de datos, atributos y cardinalidad mínima.</li>
-            <li><strong>3. Transformación:</strong> <code>catalogo.xsl</code> filtra, ordena y construye tarjetas y tablas HTML5 accesibles.</li>
-          </ul>
-        </aside>
+          <div class="info-card" style="margin-top: 1.5rem;" aria-labelledby="xml-arch-heading">
+            <h3 id="xml-arch-heading">Especificaciones transparentes y verificables</h3>
+            <p style="margin-bottom: 0.75rem; color: var(--color-ink-muted);">
+              No escondemos letras pequeñas ni fichas incompletas. Todo nuestro inventario vive en un archivo estructurado y abierto para que cualquiera pueda consultarlo:
+            </p>
+            <ul class="footer-links" style="color: var(--color-ink-muted);">
+              <li><strong>Inventario maestro:</strong> <code>datos.xml</code> reúne precios, stock y medidas de los 8 equipos.</li>
+              <li><strong>Validación estricta:</strong> <code>datos.xsd</code> y <code>datos.dtd</code> verifican que ningún dato falte o esté fuera de formato.</li>
+              <li><strong>Vista en vivo:</strong> <code>catalogo.xsl</code> transforma esos datos en tarjetas y tablas comparativas al instante.</li>
+            </ul>
+          </div>
+        </div>
+
+        <figure class="media-frame">
+          <img src="assets/about-showroom.jpg" alt="Técnico de sonido ajustando el controlador de monitores en la sala de pruebas de Lumen Audio" width="520" height="360">
+          <figcaption>
+            Sesión de ajuste y escucha comparativa antes de entregar un par de monitores a estudio.
+          </figcaption>
+        </figure>
       </div>
     </section>
 
     <section class="section section-alt" aria-labelledby="standards-table-heading">
       <div class="container">
         <header class="section-header">
-          <span class="eyebrow">Estándares de calidad</span>
-          <h2 id="standards-table-heading">Tabla de parámetros de certificación y soporte</h2>
+          <span class="eyebrow">Control en taller</span>
+          <h2 id="standards-table-heading">Qué revisamos en cada línea y cómo te respaldamos</h2>
           <p class="lead">
-            Métricas de laboratorio aplicadas por categoría de equipamiento antes de su liberación comercial.
+            Preferimos explicar exactamente qué medimos antes de la entrega y qué cubre nuestra garantía si algo falla en pleno proyecto.
           </p>
         </header>
 
         <div class="table-responsive">
           <table class="data-table" aria-describedby="standards-table-caption">
             <caption id="standards-table-caption">
-              Comparativa de tolerancias acústicas, pruebas de control de calidad, garantía estándar y tiempo de respuesta técnica por familia de producto.
+              Pruebas aplicadas en taller, margen de tolerancia aceptado, garantía base y tiempo real de respuesta técnica.
             </caption>
             <thead>
               <tr>
                 <th scope="col">Línea de producto</th>
-                <th scope="col">Prueba principal</th>
+                <th scope="col">Prueba en taller</th>
                 <th scope="col">Tolerancia máxima</th>
                 <th scope="col">Garantía base</th>
-                <th scope="col">Soporte SLA</th>
+                <th scope="col">Tiempo de respuesta</th>
               </tr>
             </thead>
             <tbody>
@@ -124,7 +136,7 @@
               </tr>
               <tr>
                 <th scope="row">Interfaces de audio</th>
-                <td>Rango dinámico y jitter de reloj</td>
+                <td>Rango dinámico y estabilidad de reloj</td>
                 <td class="num-cell">122 dB-A</td>
                 <td>3 a 5 años</td>
                 <td>12 horas hábiles</td>
@@ -139,7 +151,7 @@
             </tbody>
             <tfoot>
               <tr>
-                <th scope="row" colspan="3">Cobertura de calibración anual en laboratorio Lumen</th>
+                <th scope="row" colspan="3">Revisión y recalibración anual en nuestro taller</th>
                 <td colspan="2">Incluida el primer año en todas las líneas</td>
               </tr>
             </tfoot>
@@ -154,30 +166,30 @@
       <div class="footer-grid">
         <div>
           <h2>Lumen Audio</h2>
-          <p>Ingeniería acústica y soluciones profesionales de grabación, mezcla y monitoreo.</p>
+          <p>Taller de acústica y equipamiento de estudio. Diseñamos monitores, auriculares, interfaces y micrófonos pensados para trabajar a gusto todos los días.</p>
         </div>
         <div>
           <h3>Navegación</h3>
           <ul class="footer-links">
             <li><a href="index.html">Inicio</a></li>
             <li><a href="about.html">Nosotros</a></li>
-            <li><a href="catalog.html">Catálogo XML</a></li>
+            <li><a href="catalog.html">Catálogo</a></li>
             <li><a href="contact.html">Contacto</a></li>
           </ul>
         </div>
         <div>
-          <h3>Recursos XML</h3>
+          <h3>Ficha técnica abierta</h3>
           <ul class="footer-links">
-            <li><a href="datos.xml">Fuente datos.xml</a></li>
+            <li><a href="datos.xml">Catálogo datos.xml</a></li>
             <li><a href="datos.xsd">Esquema datos.xsd</a></li>
             <li><a href="datos.dtd">Definición datos.dtd</a></li>
-            <li><a href="catalogo.xsl">Hoja catalogo.xsl</a></li>
+            <li><a href="catalogo.xsl">Plantilla catalogo.xsl</a></li>
           </ul>
         </div>
         <div>
-          <h3>Atención</h3>
+          <h3>Visítanos</h3>
           <ul class="footer-links">
-            <li>Calle independencia</li>
+            <li>Calle Independencia</li>
             <li>Lun - Vie: 09:00 a 18:00</li>
             <li><a href="mailto:soporte@lumenaudio.example">soporte@lumenaudio.example</a></li>
           </ul>
@@ -185,7 +197,7 @@
       </div>
       <div class="footer-bottom">
         <span>&copy; 2026 Frandy Brito. Todos los derechos reservados.</span>
-        <span>Publicado para navegación estática en GitHub Pages.</span>
+        <span>Lumen Audio — Taller y sala de referencia</span>
       </div>
     </div>
   </footer>
