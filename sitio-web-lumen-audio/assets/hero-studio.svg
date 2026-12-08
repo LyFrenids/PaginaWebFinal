@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none">
+  <rect width="560" height="400" rx="24" fill="#0f172a"/>
+  <circle cx="440" cy="92" r="110" fill="#0f766e" opacity="0.22"/>
+  <circle cx="110" cy="310" r="95" fill="#d97706" opacity="0.16"/>
+
+  <!-- Acoustic panels -->
+  <rect x="48" y="46" width="84" height="120" rx="10" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <rect x="428" y="46" width="84" height="120" rx="10" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <path d="M64 70H116M64 90H116M64 110H116M64 130H116" stroke="#0f766e" stroke-width="3" stroke-linecap="round"/>
+  <path d="M444 70H496M444 90H496M444 110H496M444 130H496" stroke="#0f766e" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Studio desk -->
+  <rect x="64" y="294" width="432" height="16" rx="8" fill="#334155"/>
+  <rect x="96" y="310" width="16" height="48" rx="4" fill="#1e293b"/>
+  <rect x="448" y="310" width="16" height="48" rx="4" fill="#1e293b"/>
+
+  <!-- Left & right monitors -->
+  <rect x="86" y="182" width="76" height="104" rx="10" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="124" cy="212" r="11" fill="#334155" stroke="#d97706" stroke-width="2"/>
+  <circle cx="124" cy="252" r="22" fill="#0f172a" stroke="#0f766e" stroke-width="3"/>
+
+  <rect x="398" y="182" width="76" height="104" rx="10" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="436" cy="212" r="11" fill="#334155" stroke="#d97706" stroke-width="2"/>
+  <circle cx="436" cy="252" r="22" fill="#0f172a" stroke="#0f766e" stroke-width="3"/>
+
+  <!-- Center display & waveform -->
+  <rect x="192" y="140" width="176" height="114" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <rect x="202" y="150" width="156" height="94" rx="6" fill="#020617"/>
+  <path d="M214 198H226L234 176L244 218L254 166L264 224L274 182L284 210L294 174L304 220L314 186L324 204L334 198H346" stroke="#14b8a6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="266" y="254" width="28" height="22" fill="#334155"/>
+  <rect x="242" y="276" width="76" height="10" rx="5" fill="#475569"/>
+
+  <!-- Audio interface -->
+  <rect x="210" y="268" width="140" height="26" rx="5" fill="#0f172a" stroke="#64748b" stroke-width="1.5"/>
+  <circle cx="228" cy="281" r="5" fill="#0f766e"/>
+  <circle cx="244" cy="281" r="5" fill="#0f766e"/>
+  <circle cx="326" cy="281" r="6" fill="#f59e0b"/>
+  <rect x="262" y="278" width="44" height="6" rx="3" fill="#10b981"/>
+</svg>
